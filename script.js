@@ -1,4 +1,4 @@
-const answers = ["flag{shift_is_4}", "WALL", "flag{raven_roost}"];
+const answers = ["flag{shift_is_4}", "WALL", "flag{raven_roost}", "BLUE", "3", "RIGHT"];
 const solved = new Set();
 const scoreDisplay = document.querySelector("#score-display");
 const resultDialog = document.querySelector("#result-dialog");
