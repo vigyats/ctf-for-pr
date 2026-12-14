@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111313">
+  <title>Graffiti — CTF</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <a class="wordmark" href="#" aria-label="Graffiti CTF home"><span>G</span>RAFFITI</a>
+      <span class="edition">FIELD NOTES / 001</span>
+    </header>
+
+    <section class="intro" aria-labelledby="page-title">
+      <p class="eyebrow">THREE CHALLENGES · ONE WALL</p>
+      <h1 id="page-title">Find your way <span>in.</span></h1>
+      <p class="intro-copy">Crack the codes. Follow the traces. Leave your mark.</p>
+    </section>
+
+    <section class="challenge-grid" aria-label="CTF challenges">
+      <article class="challenge-card">
+        <div class="card-heading">
+          <span class="number">01</span>
+          <span class="category">CRYPTO</span>
+        </div>
+        <h2>Shift work</h2>
+        <p class="description">A message was pushed a few letters down the alphabet. Bring it back.</p>
+        <div class="cipher-text" aria-label="Encrypted message">jpek{wlmjx_mw_4}</div>
+        <button class="text-button" type="button" id="hint-button" aria-expanded="false" aria-controls="hint">
+          Need a nudge?
+        </button>
+        <p class="hint" id="hint" hidden>Each letter was shifted forward by 4. Shift it back.</p>
+        <form class="answer-form" data-challenge="0">
+          <label class="sr-only" for="answer-1">Flag for Shift work</label>
+          <input id="answer-1" name="answer" type="text" placeholder="Enter the flag" autocomplete="off" spellcheck="false" required>
+          <button type="submit" aria-label="Submit Shift work flag">↗</button>
+        </form>
+        <p class="feedback" aria-live="polite"></p>
+      </article>
+
+      <article class="challenge-card">
+        <div class="card-heading">
+          <span class="number">02</span>
+          <span class="category">WORDS</span>
+        </div>
+        <h2>First impressions</h2>
+        <p class="description">Four notes from the night crew. Read each one carefully.</p>
+        <div class="notes">
+          <p>We arrived before the streetlights clicked off, carrying paint and a thermos of coffee. The old brick wall looked blank in the blue morning haze, but every crack seemed to hold a story. By noon, the first layer was dry, and the corner had started to feel like ours.</p>
+          <p>After the rain passed, we returned with brushes wrapped in newspaper. The colors ran brighter than expected against the damp red bricks. A cyclist slowed down to watch, then waved as the first shape took form beneath the railway arch.</p>
+          <p>Late in the afternoon, the smallest details came together: a fine white line, a crooked star, and a tiny signature tucked near the bottom. Nobody agreed on which part mattered most. We left the wall to speak for itself.</p>
+          <p>Lights from the passing trains swept across the finished piece. For a moment, the whole wall seemed to move. We packed up our supplies and walked home through quiet streets, already thinking about what the next blank space might become.</p>
+        </div>
+        <form class="answer-form" data-challenge="1">
+          <label class="sr-only" for="answer-2">Flag for First impressions</label>
+          <input id="answer-2" name="answer" type="text" placeholder="Enter the flag" autocomplete="off" spellcheck="false" required>
+          <button type="submit" aria-label="Submit First impressions flag">↗</button>
+        </form>
+        <p class="feedback" aria-live="polite"></p>
+      </article>
+
+      <article class="challenge-card challenge-card-wide">
+        <div class="card-heading">
+          <span class="number">03</span>
+          <span class="category">OSINT</span>
+        </div>
+        <h2>The last exhibition</h2>
+        <p class="description">A photographer vanished from the scene. Reconstruct their final public trail.</p>
+        <div class="dossier">
+          <p><span>PROFILE / @northwindow</span> “Collecting forgotten corners.” Bio last edited on 18 October. The profile’s oldest pinned image is a contact sheet marked <code>roll_27</code>.</p>
+          <p><span>EVENT ARCHIVE / Open Doors</span> The 2022 programme lists a closing-night photo walk on the last Friday of October. The route began at the city’s decommissioned clock station and ended at the venue whose name is also a kind of bird shelter.</p>
+          <p><span>PHOTO CAPTION / roll_27, frame 09</span> “Last stop before the lights go out. Same place as the first show.” In the reflection: a sign with the letters <code>R _ V _ N</code>. The caption was posted at 21:14.</p>
+          <p><span>VENUE GUESTBOOK / archived</span> The final entry, timestamped 21:14 on 28 October 2022, reads: “Back where it started. Thanks for keeping the door open.” The venue’s first exhibition opened in 2017.</p>
+        </div>
+        <p class="task">Find the venue. Submit its name in lowercase, with underscores instead of spaces, wrapped as <code>flag{venue_name}</code>.</p>
+        <form class="answer-form" data-challenge="2">
+          <label class="sr-only" for="answer-3">Flag for The last exhibition</label>
+          <input id="answer-3" name="answer" type="text" placeholder="Enter the flag" autocomplete="off" spellcheck="false" required>
+          <button type="submit" aria-label="Submit The last exhibition flag">↗</button>
+        </form>
+        <p class="feedback" aria-live="polite"></p>
+      </article>
+    </section>
+
+    <footer><span>GRAFFITI CTF</span><span id="score-display">SCORE&nbsp; 000</span></footer>
+  </main>
+
+  <dialog class="result-dialog" id="result-dialog" aria-labelledby="result-title">
+    <form method="dialog" class="dialog-close-form"><button class="close-button" aria-label="Close">×</button></form>
+    <p class="eyebrow">ENTRY RECORDED</p>
+    <h2 id="result-title">See you in <span>Graffiti.</span></h2>
+    <p id="result-message">Your score is 000.</p>
+    <button class="dialog-button" id="continue-button" type="button">Back to the wall <span>↗</span></button>
+  </dialog>
+</body>
+</html>
